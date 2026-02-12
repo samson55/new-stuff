@@ -1,0 +1,7 @@
+## Interface: 110002
+## Title: Buff Tracker
+## Notes: Tracks buff duration and stacks with an icon overlay display
+## Author: Claude
+## Version: 1.0.0
+
+BuffTracker.lua
